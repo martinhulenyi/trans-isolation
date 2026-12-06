@@ -5,14 +5,13 @@ title: Home
 # Trans_isolation workshop 2027!
 
 {% include figure.html img="Drave_2023.jpg" alt="intro image here" caption="Library workshop" width="75%" %}
-
+*Workshop date and location*
 A minimal Jekyll theme for creating workshop websites.
+*Spakers*
 
 *Add your workshop abstract here!*
 
-Learn how to create a super quick easy website for a workshop by writing a few markdown files! 
-Host it for free on GitHub with gh-pages, and share!
-Fun!
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. In pulvinar consequat enim, ac venenatis nisl aliquet quis. Quisque consectetur condimentum interdum. Proin sed quam at quam lacinia mollis. Nullam lacinia euismod enim, vel varius odio mattis sit amet. Fusce luctus leo lorem, quis aliquet diam ornare et. Donec ut lectus ut mi tristique semper. Vivamus posuere nibh odio, vel cursus neque faucibus sit amet. Phasellus sagittis ultrices arcu, sit amet posuere erat egestas quis. Nulla molestie nibh commodo, feugiat sapien ac, sodales tortor. Pellentesque vitae dolor nibh. Sed feugiat est euismod tempor accumsan. Mauris vel lectus iaculis, consequat turpis ut, convallis mi. 
 
 *See also:* [workshop-template-b](https://evanwill.github.io/workshop-template-b/), Bootstrap version.
 
