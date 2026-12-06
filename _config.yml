@@ -15,11 +15,11 @@ keywords: "workshops, OER, Open Education, websites, gh-pages, jekyll"
 
 # author settings for cc-by, appears in the footer
 author: evan will
-pub_year: 2018
-github_username: evanwill
+pub_year: 2027
+github_username: martinhulenyi
 
 # add the full url for the github repository
-repo: "https://github.com/evanwill/workshop-template"
+repo: "https://github.com/martinhulenyi/trans-isolation"
 
 # site urls
 # Optional if using GitHub Pages! If building manually, these must be set correctly.
