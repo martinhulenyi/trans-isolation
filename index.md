@@ -2,9 +2,9 @@
 title: Home
 ---
 
-# Workshop Template!
+# Trans_isolation workshop 2027!
 
-{% include figure.html img="uidaho-workshop.jpg" alt="intro image here" caption="Library workshop" width="75%" %}
+{% include figure.html img="Drave_2023.jpg" alt="intro image here" caption="Library workshop" width="75%" %}
 
 A minimal Jekyll theme for creating workshop websites.
 
