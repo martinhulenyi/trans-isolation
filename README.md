@@ -1,3 +1,3 @@
-# Website for MMM '24
+# Website for the trans_isolation workshop
 
 https://www.mmm2024.org/
